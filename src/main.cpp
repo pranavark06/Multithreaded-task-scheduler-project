@@ -7,16 +7,16 @@
 #include <vector>
 
 namespace {
+// Using a struct to represent a single task entered by the user prior to scheduling 
 struct UserTask {
     std::string name;
-    int urgency;
+    int urgency; // Shows the most urgent task my priority from 1-5 scale
 };
-
 bool readTaskCount(std::size_t& count) {
     long long input = 0;
     std::cout << "How many tasks do you want to prioritize? ";
     if (!(std::cin >> input) || input <= 0) {
-        std::cerr << "Please enter a positive whole number of tasks.\n";
+        std::cerr << "Please enter a positive number of tasks.\n";
         return false;
     }
     count = static_cast<std::size_t>(input);
