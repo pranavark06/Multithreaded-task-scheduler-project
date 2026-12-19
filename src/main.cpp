@@ -23,7 +23,7 @@ bool readTaskCount(std::size_t& count) {
     std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
     return true;
 }
-}  // namespace
+} // namespace
 
 int main() {
     std::size_t taskCount = 0;
